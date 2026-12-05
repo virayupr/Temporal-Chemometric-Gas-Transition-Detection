@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+data/*.txt
+data/*.zip
