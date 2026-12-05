@@ -1,0 +1,14 @@
+Metric,Expected,Recomputed,Absolute_Difference,Status
+events,71.0,71.0,0.0,PASS
+detected_events,37.0,37.0,0.0,PASS
+missed_events,34.0,34.0,0.0,PASS
+alarm_episodes,39.0,39.0,0.0,PASS
+matched_alarm_episodes,37.0,37.0,0.0,PASS
+false_alarm_episodes,2.0,2.0,0.0,PASS
+event_recall,0.5211,0.5211267605633803,2.6760563380245905e-05,PASS
+alarm_precision,0.9487,0.9487179487179487,1.794871794869035e-05,PASS
+event_f1,0.6727,0.6727272727272727,2.727272727276464e-05,PASS
+false_alarms_per_hour,0.8555,0.8555143245179714,1.4324517971342487e-05,PASS
+mean_delay_s,19.7,19.7027027027027,0.002702702702702453,PASS
+median_delay_s,18.0,18.0,0.0,PASS
+max_delay_s,30.0,30.0,0.0,PASS
