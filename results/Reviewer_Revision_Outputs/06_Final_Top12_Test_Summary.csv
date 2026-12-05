@@ -1,0 +1,2 @@
+threshold,events,detected_events,missed_events,event_recall,alarm_episodes,matched_alarm_episodes,false_alarm_episodes,alarm_precision,event_f1,false_alarms_per_hour,mean_delay_s,median_delay_s,max_delay_s
+0.04230292699780655,71,37,34,0.5211267605633803,39,37,2,0.9487179487179487,0.6727272727272727,0.8555143245179714,19.7027027027027,18.0,30.0
