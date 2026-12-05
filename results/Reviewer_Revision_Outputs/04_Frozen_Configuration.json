@@ -1,0 +1,28 @@
+{
+    "variant": "Top-12 Median + EWMA",
+    "sensors": [
+        "s6",
+        "s5",
+        "s14",
+        "s16",
+        "s8",
+        "s7",
+        "s13",
+        "s12",
+        "s3",
+        "s15",
+        "s4",
+        "s11"
+    ],
+    "aggregation": "median",
+    "ewma_alpha": 0.4,
+    "percentile": 94.0,
+    "threshold": 0.04230292699780655,
+    "detection_window_seconds": 30.0,
+    "gap_tolerance": 1,
+    "false_alarm_limit": 3.0,
+    "validation_recall": 0.6710526315789473,
+    "validation_precision": 0.9107142857142857,
+    "validation_f1": 0.7727272727272728,
+    "validation_false_alarms_per_hour": 2.1386816215959326
+}
