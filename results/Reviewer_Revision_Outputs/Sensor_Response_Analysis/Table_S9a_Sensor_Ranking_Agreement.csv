@@ -1,0 +1,7 @@
+Metric,Value
+Number of sensor channels,16.00000000
+Spearman rank correlation,0.71764706
+Kendall rank correlation,0.51666667
+Mean absolute rank displacement,2.50000000
+Median absolute rank displacement,1.00000000
+Maximum absolute rank displacement,8.00000000
