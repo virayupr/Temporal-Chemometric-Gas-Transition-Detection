@@ -1,0 +1,11 @@
+Dataset,Nominal_Frequency_Hz,Stride,Samples,Duration_s,Median_Interval_s,Repeated_Timestamps,Backward_Timestamps,Transition_Events,Original_Transition_Events,Transition_Count_Ratio_pct
+Ethylene–CO,1,100,42083,42086.95,1.0,0,0,372,372,100.0
+Ethylene–CO,2,50,84166,42087.45,0.5,0,0,372,372,100.0
+Ethylene–CO,5,20,210414,42087.55,0.2,0,0,372,372,100.0
+Ethylene–CO,10,10,420827,42087.55,0.1,0,0,372,372,100.0
+Ethylene–CO,100,1,4208261,42087.55,0.01,122672,0,372,372,100.0
+Ethylene–Methane,1,100,41786,41790.16,1.0,0,0,351,351,100.0
+Ethylene–Methane,2,50,83571,41790.16,0.5,0,0,351,351,100.0
+Ethylene–Methane,5,20,208926,41790.16,0.2,0,0,351,351,100.0
+Ethylene–Methane,10,10,417851,41790.16,0.1,0,0,351,351,100.0
+Ethylene–Methane,100,1,4178504,41790.19,0.01,104950,0,351,351,100.0
