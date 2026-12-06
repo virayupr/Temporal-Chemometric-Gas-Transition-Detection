@@ -1,0 +1,33 @@
+name: Verify repository integrity
+on:
+  push:
+    branches: [reproducibility-fix, main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify archived file checksums
+        run: |
+          python - <<'PY'
+          import csv, hashlib, pathlib, subprocess
+          root = pathlib.Path('.')
+          with open('FILE_MANIFEST.csv', newline='', encoding='utf-8') as f:
+              rows = list(csv.DictReader(f))
+          expected = {r['Relative_Path']: r for r in rows}
+          assert len(expected) == len(rows), 'Duplicate manifest entries'
+          tracked = set(subprocess.check_output(['git', 'ls-files', '-z']).decode().strip('\0').split('\0'))
+          tracked -= {'FILE_MANIFEST.csv', '.github/workflows/verify-manifest.yml'}
+          assert tracked == set(expected), (tracked - set(expected), set(expected) - tracked)
+          failures = []
+          for name, row in expected.items():
+              data = (root / name).read_bytes()
+              if len(data) != int(row['Size_Bytes']) or hashlib.sha256(data).hexdigest() != row['SHA256']:
+                  failures.append(name)
+          assert not failures, failures
+          print(f'PASS: {len(rows)} archived files verified')
+          PY
