@@ -1,0 +1,17 @@
+{
+    "Python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "Platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "Processor": "x86_64",
+    "Execution_environment": "Google Colab",
+    "Export_date_UTC": "2026-12-05T17:16:45.664043+00:00",
+    "Packages": [
+        "numpy==2.4.6",
+        "pandas==2.2.3",
+        "scipy==1.16.3",
+        "scikit-learn==1.6.1",
+        "matplotlib==3.10.0",
+        "openpyxl==3.1.5",
+        "psutil==5.9.5",
+        "nbformat==5.11.1"
+    ]
+}
