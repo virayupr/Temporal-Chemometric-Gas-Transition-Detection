@@ -88,7 +88,7 @@ differencing and short-gap alarm merging.
 The supplementary sampling-frequency analysis uses common native
 transition timestamps. Its 1 Hz result therefore differs from the
 original held-out evaluation, which uses downsampled transition
-timestamps.
+timestamps. The original held-out 1 Hz F1-score is 0.6727; the common-native-reference 1 Hz F1-score is 0.6545. These are distinct evaluation protocols and should not be treated as interchangeable.
 
 ### Sensor Responsiveness
 
@@ -165,8 +165,8 @@ saved execution outputs.
 2. Obtain the original dataset from the UCI Machine Learning Repository.
 3. Open the computational notebook in Google Colab.
 4. Follow the dataset extraction and path configuration instructions.
-5. Upload the original Python source from src/ when requested.
-6. Execute the computational cells in the documented order.
+5. Upload `src/mosquito_22_08 (1).py` and the dataset ZIP named `gas+sensor+array+under+dynamic+gas+mixtures (1).zip` when requested.
+6. In a fresh Colab runtime, execute cells from the beginning in order. The second cell executes the original source through Cell 50, including development-only sensor ranking. Do not proceed to the top-12 sweep unless this initialization completes successfully. The sweep creates its output directory before writing results.
 7. Compare the generated numerical outputs with the archived results.
 
 The notebook includes Colab-specific operations and may require
@@ -256,8 +256,7 @@ or fire-detection system.
 The original executed notebook, source codes, numerical outputs,
 figures and supplementary analyses are archived.
 
-Independent fresh-runtime end-to-end execution verification
-has not yet been completed.
+A previous user-run fresh-runtime reproduction reported 129 of 129 numerical checks passing. This is a reported computational result, not a new independent execution of the current repository revision. The exported Python source is synchronized with the notebook code cells; Colab-specific operations remain intentional.
 
 ## Citation
 
