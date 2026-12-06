@@ -1,0 +1,16 @@
+Frequency_Hz,Method_ID,Method,Test_Samples,Test_Events,Validation_Eligible,Detected,Missed,Alarm_Episodes,False_Alarm_Episodes,Recall,Precision,F1,False_Alarms_per_Hour,Median_Delay_s,Ground_Truth
+1,A,Consecutive sample,8417,71,True,36.0,35.0,39.0,3.0,0.5070422535211268,0.9230769230769231,0.6545454545454545,1.283271,18.95,Native transition timestamps
+1,B,Fixed 1 s lag,8417,71,True,36.0,35.0,39.0,3.0,0.5070422535211268,0.9230769230769231,0.6545454545454545,1.283271,18.95,Native transition timestamps
+1,C,Fixed lag + alarm merging,8417,71,True,36.0,35.0,39.0,3.0,0.5070422535211268,0.9230769230769231,0.6545454545454545,1.283271,18.95,Native transition timestamps
+2,A,Consecutive sample,16834,71,True,10.0,61.0,16.0,6.0,0.14084507042253522,0.625,0.22988505747126436,2.566391,18.69,Native transition timestamps
+2,B,Fixed 1 s lag,16834,71,True,30.0,41.0,33.0,3.0,0.4225352112676056,0.9090909090909091,0.5769230769230769,1.283195,19.19,Native transition timestamps
+2,C,Fixed lag + alarm merging,16834,71,True,30.0,41.0,32.0,2.0,0.4225352112676056,0.9375,0.5825242718446602,0.855464,19.19,Native transition timestamps
+5,A,Consecutive sample,42084,71,True,5.0,66.0,8.0,3.0,0.07042253521126761,0.625,0.12658227848101267,1.28318,19.74,Native transition timestamps
+5,B,Fixed 1 s lag,42084,71,True,22.0,49.0,23.0,1.0,0.30985915492957744,0.9565217391304348,0.46808510638297873,0.427727,20.645,Native transition timestamps
+5,C,Fixed lag + alarm merging,42084,71,True,36.0,35.0,39.0,3.0,0.5070422535211268,0.9230769230769231,0.6545454545454545,1.28318,18.845,Native transition timestamps
+10,A,Consecutive sample,84167,71,True,0.0,71.0,0.0,0.0,0.0,0.0,0.0,0.0,,Native transition timestamps
+10,B,Fixed 1 s lag,84167,71,True,23.0,48.0,23.0,0.0,0.323943661971831,1.0,0.48936170212765956,0.0,20.74,Native transition timestamps
+10,C,Fixed lag + alarm merging,84167,71,True,42.0,29.0,47.0,5.0,0.5915492957746479,0.8936170212765957,0.711864406779661,2.138633,18.105,Native transition timestamps
+100,A,Consecutive sample,841661,71,False,,,,,,,,,,Native transition timestamps
+100,B,Fixed 1 s lag,841661,71,True,22.0,49.0,26.0,4.0,0.30985915492957744,0.8461538461538461,0.4536082474226804,1.710907,20.685,Native transition timestamps
+100,C,Fixed lag + alarm merging,841661,71,True,48.0,23.0,51.0,3.0,0.676056338028169,0.9411764705882353,0.7868852459016393,1.28318,18.065,Native transition timestamps
