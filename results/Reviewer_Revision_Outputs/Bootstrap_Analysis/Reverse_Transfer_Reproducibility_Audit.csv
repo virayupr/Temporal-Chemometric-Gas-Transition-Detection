@@ -1,0 +1,10 @@
+Metric,Expected,Reproduced,Status
+events,372.0,372.0,PASS
+detected_events,150.0,150.0,PASS
+missed_events,222.0,222.0,PASS
+alarm_episodes,184.0,184.0,PASS
+false_alarm_episodes,34.0,34.0,PASS
+event_recall,0.4032258064516129,0.4032258064516129,PASS
+alarm_precision,0.8152173913043478,0.8152173913043478,PASS
+event_f1,0.539568345323741,0.539568345323741,PASS
+false_alarms_per_hour,2.9083,2.908264913470803,PASS
