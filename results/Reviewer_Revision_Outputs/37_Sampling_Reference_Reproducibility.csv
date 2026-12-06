@@ -1,0 +1,22 @@
+Method,Metric,Expected,Observed,Status
+A - Consecutive sample,Detected,37.0,36.0,CHECK
+A - Consecutive sample,Missed,34.0,35.0,CHECK
+A - Consecutive sample,Alarm_Episodes,39.0,39.0,PASS
+A - Consecutive sample,False_Alarm_Episodes,2.0,3.0,CHECK
+A - Consecutive sample,Recall,0.5211267605633803,0.5070422535211268,CHECK
+A - Consecutive sample,Precision,0.9487179487179487,0.9230769230769231,CHECK
+A - Consecutive sample,F1,0.6727272727272727,0.6545454545454545,CHECK
+B - Fixed 1 s lag,Detected,37.0,36.0,CHECK
+B - Fixed 1 s lag,Missed,34.0,35.0,CHECK
+B - Fixed 1 s lag,Alarm_Episodes,39.0,39.0,PASS
+B - Fixed 1 s lag,False_Alarm_Episodes,2.0,3.0,CHECK
+B - Fixed 1 s lag,Recall,0.5211267605633803,0.5070422535211268,CHECK
+B - Fixed 1 s lag,Precision,0.9487179487179487,0.9230769230769231,CHECK
+B - Fixed 1 s lag,F1,0.6727272727272727,0.6545454545454545,CHECK
+C - Fixed lag + alarm merging,Detected,37.0,36.0,CHECK
+C - Fixed lag + alarm merging,Missed,34.0,35.0,CHECK
+C - Fixed lag + alarm merging,Alarm_Episodes,39.0,39.0,PASS
+C - Fixed lag + alarm merging,False_Alarm_Episodes,2.0,3.0,CHECK
+C - Fixed lag + alarm merging,Recall,0.5211267605633803,0.5070422535211268,CHECK
+C - Fixed lag + alarm merging,Precision,0.9487179487179487,0.9230769230769231,CHECK
+C - Fixed lag + alarm merging,F1,0.6727272727272727,0.6545454545454545,CHECK
