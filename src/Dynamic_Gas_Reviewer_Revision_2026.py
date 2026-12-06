@@ -70,6 +70,11 @@ exec(
 # NOTEBOOK CELL 3
 # =================================================================
 
+from pathlib import Path
+import json
+OUTPUT = Path('Reviewer_Revision_Outputs')
+OUTPUT.mkdir(parents=True, exist_ok=True)
+
 # ============================================================
 # COMPLETE TOP-12 VALIDATION THRESHOLD SWEEP
 # ============================================================
