@@ -1,0 +1,12 @@
+Metric,Value
+Transition events,71.0
+Detected events,27.0
+Missed events,44.0
+Event recall,0.38028169014084506
+Alarm precision,0.84375
+Event F1-score,0.5242718446601942
+False alarm episodes,5.0
+False alarms per hour,2.1387858112949285
+Mean detection delay (s),20.37037037037037
+Median detection delay (s),19.0
+Maximum detection delay (s),29.0
