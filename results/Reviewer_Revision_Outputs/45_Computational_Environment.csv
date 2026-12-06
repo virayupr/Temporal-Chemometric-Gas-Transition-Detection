@@ -1,0 +1,11 @@
+Parameter,Value
+Operating_System,Linux-6.6.159+-x86_64-with-glibc2.39
+CPU_Model,Intel(R) Xeon(R) CPU @ 2.20GHz
+Physical_CPU_Cores,1
+Logical_CPU_Cores,2
+Total_RAM_GB,13.605818368
+Python_Version,3.13.18
+NumPy_Version,2.4.6
+Pandas_Version,2.2.3
+SciPy_Version,1.16.3
+Scikit_Learn_Version,1.6.1
