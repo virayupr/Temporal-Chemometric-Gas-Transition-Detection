@@ -1,6 +1,4 @@
-# Interpretable Temporal Chemometric Fusion for Gas-Transition
-# Detection with Bidirectional Cross-Mixture Validation
-# in Metal-Oxide Sensor Arrays
+# Interpretable Temporal Chemometric Fusion for Gas-Transition Detection with Bidirectional Cross-Mixture Validation in Metal-Oxide Sensor Arrays
 
 ## Authors
 
@@ -12,94 +10,262 @@ Pune, Maharashtra, India.
 
 ## Overview
 
-This repository contains the computational materials and
-numerical results associated with the study of interpretable
-event-level gas-transition detection using a 16-channel
-metal-oxide sensor array.
+This repository provides the computational materials, numerical results,
+figures, supplementary tables and verification audits associated with
+an interpretable temporal chemometric framework for event-level
+gas-transition detection using a 16-channel metal-oxide sensor array.
 
-## Research components
+The framework integrates development-only standardization, temporal
+differencing, responsive-channel selection, robust median fusion,
+exponentially weighted moving-average evidence accumulation and
+validation-constrained operating-point selection.
 
-1. Development-only standardization and sensor ranking
-2. Robust median fusion and EWMA evidence accumulation
-3. Validation-constrained operating-point selection
-4. Conventional baseline and ablation comparisons
-5. Bidirectional frozen cross-mixture transfer
-6. Circular moving-block bootstrap uncertainty analysis
-7. Sampling-frequency sensitivity analysis
-8. Computational efficiency evaluation
-9. Cross-mixture sensor responsiveness analysis
+## Research Components
 
-## Principal results
+1. Chronological development-validation-test partitioning.
+2. Development-only standardization and sensor responsiveness ranking.
+3. Validation-based detector configuration selection.
+4. Conventional baseline and ablation comparisons.
+5. Held-out event-level performance evaluation.
+6. Bidirectional frozen cross-mixture transfer.
+7. Circular moving-block bootstrap uncertainty analysis.
+8. Sampling-frequency sensitivity analysis.
+9. Computational efficiency evaluation.
+10. Cross-mixture sensor responsiveness analysis.
 
-Original held-out ethylene-CO evaluation:
+## Principal Results
 
-- Detected events: 37/71
-- Recall: 0.5211
-- Alarm precision: 0.9487
-- Event-level F1-score: 0.6727
-- False alarms per hour: 0.8555
-- Median detection delay: 18 s
+### Held-out Ethylene-CO Evaluation
 
-Frozen cross-mixture transfer:
+| Performance metric | Value |
+|---|---:|
+| Reference transitions | 71 |
+| Detected transitions | 37 |
+| Missed transitions | 34 |
+| Recall | 0.5211 |
+| Alarm precision | 0.9487 |
+| Event-level F1-score | 0.6727 |
+| False alarms per hour | 0.8555 |
+| Median detection delay | 18 s |
 
-- CO to CH4 F1-score: 0.4606
-- CH4 to CO F1-score: 0.5396
+### Bidirectional Cross-Mixture Transfer
 
-Sampling-frequency sensitivity:
+| Performance metric | CO to CH4 | CH4 to CO |
+|---|---:|---:|
+| Reference transitions | 351 | 372 |
+| Detected transitions | 114 | 150 |
+| Recall | 0.3248 | 0.4032 |
+| Alarm precision | 0.7917 | 0.8152 |
+| F1-score | 0.4606 | 0.5396 |
+| False alarms per hour | 2.5843 | 2.9083 |
 
-- Adapted 1 Hz F1-score: 0.6545
-- Adapted 100 Hz F1-score: 0.7869
+### Bootstrap Uncertainty Analysis
 
-The sampling-frequency analysis uses common native transition
-timestamps and a different event reference from the original
-1 Hz evaluation.
+Circular moving-block bootstrap analysis was performed using
+10,000 replicates and block durations of 300, 600, 1200 and
+1800 seconds.
 
-Sensor responsiveness:
+For the representative 600-second block duration, the observed
+directional recall difference was 0.0784, with a 95% confidence
+interval of -0.0194 to 0.1725.
+
+The directional difference was not statistically distinguishable
+from zero under the investigated block durations.
+
+### Sampling-Frequency Sensitivity
+
+| Sampling frequency | Adapted detector F1-score |
+|---|---:|
+| 1 Hz | 0.6545 |
+| 2 Hz | 0.5825 |
+| 5 Hz | 0.6545 |
+| 10 Hz | 0.7119 |
+| 100 Hz | 0.7869 |
+
+The adapted detector incorporates fixed-duration temporal
+differencing and short-gap alarm merging.
+
+The supplementary sampling-frequency analysis uses common native
+transition timestamps. Its 1 Hz result therefore differs from the
+original held-out evaluation, which uses downsampled transition
+timestamps.
+
+### Sensor Responsiveness
 
 - Spearman rank correlation: 0.7176
 - Kendall rank correlation: 0.5167
 - Top-12 sensor overlap: 91.67%
 
-## Repository structure
+These results describe empirical sensor responsiveness and do not
+establish causal physicochemical mechanisms.
 
-- notebooks/: Output-free Colab notebook reconstructed from the exported revision cells
-- `mosquito_22_08 (1).py`: Original Python source
-- `Dynamic_Gas_Reviewer_Revision_2026.py`: Exported revision code
-- results/: Numerical outputs, tables and audits
-- data/: Original dataset access instructions
-- environment/: Software environment information
-- requirements.txt: Recorded package versions
+## Repository Structure
 
+    Temporal-Chemometric-Gas-Transition-Detection/
+    |
+    |-- data/
+    |   |-- README.md
+    |
+    |-- environment/
+    |   |-- environment.json
+    |
+    |-- notebooks/
+    |   |-- Dynamic_Gas_Reviewer_Revision_2026.ipynb
+    |
+    |-- src/
+    |   |-- Dynamic_Gas_Reviewer_Revision_2026.py
+    |   |-- mosquito_22_08 (1).py
+    |
+    |-- results/
+    |   |-- Additional_Outputs/
+    |   |-- Reviewer_Revision_Outputs/
+    |       |-- Bootstrap_Analysis/
+    |       |-- Sensor_Response_Analysis/
+    |
+    |-- README.md
+    |-- requirements.txt
+    |-- FILE_MANIFEST.csv
+    |-- .gitignore
 
-## Reproduction
+## Dataset Availability
 
-1. Download the original UCI dataset.
-2. Open [the revision notebook](https://colab.research.google.com/github/virayupr/Temporal-Chemometric-Gas-Transition-Detection/blob/main/notebooks/Dynamic_Gas_Reviewer_Revision_2026.ipynb) in Google Colab.
-3. Upload the original Python source when requested.
-4. Follow the notebook's dataset preparation instructions.
-5. Execute the computational cells in the documented order.
+The study uses the publicly available dataset:
 
-The notebook contains Colab-specific operations and may
-require manual file uploads and path adjustments.
+**Gas Sensor Array under Dynamic Gas Mixtures**
 
-The exported Python file is a source-code reference and
-is not guaranteed to execute as a standalone script.
+UCI Machine Learning Repository:
 
-## Scientific limitations
+https://archive.ics.uci.edu/dataset/322/gas+sensor+array+under+dynamic+gas+mixtures
 
-The analysis is based on two continuous gas-mixture
-recordings. Configuration-selection verification and
-sampling-frequency sensitivity analyses are retrospective.
+Required recordings:
+
+- ethylene_CO.txt
+- ethylene_methane.txt
+
+The original raw dataset is not redistributed in this repository.
+Download it directly from the UCI Machine Learning Repository.
+
+Additional dataset preparation instructions are provided in
+[data/README.md](data/README.md).
+
+## Computational Notebook
+
+The original executed computational notebook is available at:
+
+[Dynamic Gas Reviewer Revision Notebook](notebooks/Dynamic_Gas_Reviewer_Revision_2026.ipynb)
+
+[Open in Google Colab](https://colab.research.google.com/github/virayupr/Temporal-Chemometric-Gas-Transition-Detection/blob/main/notebooks/Dynamic_Gas_Reviewer_Revision_2026.ipynb)
+
+The notebook contains the original computational cells and
+saved execution outputs.
+
+## Reproduction Instructions
+
+1. Download or clone this repository.
+2. Obtain the original dataset from the UCI Machine Learning Repository.
+3. Open the computational notebook in Google Colab.
+4. Follow the dataset extraction and path configuration instructions.
+5. Upload the original Python source from src/ when requested.
+6. Execute the computational cells in the documented order.
+7. Compare the generated numerical outputs with the archived results.
+
+The notebook includes Colab-specific operations and may require
+manual file uploads and path adjustments.
+
+The exported Python file is provided as a source-code reference
+and is not guaranteed to execute as a standalone script.
+
+## Computational Environment
+
+The recorded computational environment and package versions
+are available in:
+
+- [environment/environment.json](environment/environment.json)
+- [requirements.txt](requirements.txt)
+
+Computational timing measurements may vary across hardware,
+software environments and runtime conditions.
+
+## Figures and Supplementary Materials
+
+The final reviewer-revision results are located in:
+
+[Reviewer Revision Outputs](results/Reviewer_Revision_Outputs/)
+
+The repository includes:
+
+- Corrected manuscript Figures 3-6.
+- Supplementary Figures S1-S9.
+- Supplementary Tables S1-S9.
+- Validation and ablation results.
+- Comparable false-alarm-budget baseline evaluations.
+- Event-level detection and alarm records.
+- Bootstrap confidence intervals and directional comparisons.
+- Sampling-frequency sensitivity results.
+- Computational efficiency benchmarks.
+- Sensor responsiveness and ranking comparisons.
+- Numerical verification and reproducibility audits.
+
+Supplementary Table S1 corresponds to the comparable false-alarm
+baseline results in 16_Comparable_FA_Baseline_Results.csv.
+
+Figures are provided in PNG and PDF formats.
+
+## Historical Outputs
+
+The Additional_Outputs directory contains earlier computational
+outputs retained for research traceability.
+
+These historical files may correspond to earlier detector
+configurations and should not be used in place of the corrected
+manuscript figures and final reviewer-revision results.
+
+For manuscript-related numerical results, use the files in
+Reviewer_Revision_Outputs.
+
+## File Integrity
+
+FILE_MANIFEST.csv provides the relative path, file type, size
+and SHA-256 checksum of each archived repository file.
+
+The manifest excludes itself and internal Git metadata.
+
+The original research archive was verified against its SHA-256
+manifest before transfer to this repository.
+
+## Scientific Limitations
+
+The study is based on two continuous gas-mixture recordings.
+
+Configuration-selection verification and sampling-frequency
+sensitivity analyses are retrospective.
+
+Bootstrap confidence intervals quantify conditional
+within-recording uncertainty and do not establish
+generalization across independent recording populations.
+
+Validation-constrained false-alarm operating points do not
+guarantee equivalent false-alarm rates under distribution shift.
 
 The detector is intended for supplementary gas-transition
-monitoring and is not validated as a standalone
-safety-critical or fire-detection system.
+monitoring and is not validated as a standalone safety-critical
+or fire-detection system.
 
-## Archive status
+## Reproducibility Status
 
-The source code, output-free notebook and numerical outputs are available. The original executed notebook, standalone figure files and complete checksum manifest have not yet been verified or uploaded in full. The reconstructed notebook has not been executed end-to-end in a fresh runtime. Figures can be regenerated using the analysis cells. Bootstrap intervals describe conditional within-recording uncertainty; directional differences are not statistically distinguishable under the investigated block lengths.
+The original executed notebook, source codes, numerical outputs,
+figures and supplementary analyses are archived.
+
+Independent fresh-runtime end-to-end execution verification
+has not yet been completed.
 
 ## Citation
 
-Please cite the associated manuscript.
-Publication details will be updated after acceptance.
+Please cite the associated research manuscript:
+
+Vivekanandan N and Rajeswari K.
+Interpretable Temporal Chemometric Fusion for Gas-Transition
+Detection with Bidirectional Cross-Mixture Validation in
+Metal-Oxide Sensor Arrays.
+
+Publication details and DOI will be updated after publication.
