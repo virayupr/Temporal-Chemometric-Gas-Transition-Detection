@@ -1,0 +1,5 @@
+Top_K,Common_Sensors_Count,Overlap_pct,Jaccard_Similarity,Common_Sensors,CO_Only,CH4_Only
+4,2,50.00000000,0.33333333,"s14, s16","s5, s6","s8, s13"
+8,7,87.50000000,0.77777778,"s5, s7, s8, s12, s13, s14, s16",s6,s15
+12,11,91.66666667,0.84615385,"s3, s4, s5, s6, s7, s8, s12, s13, s14, s15, s16",s11,s2
+16,16,100.00000000,1.00000000,"s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16",,
